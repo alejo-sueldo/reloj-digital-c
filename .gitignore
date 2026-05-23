@@ -1,0 +1,14 @@
+# Archivos ejecutables (Programas compilados)
+*.exe
+*.out
+
+# Carpetas de compilación o resultados
+output/
+build/
+
+# Configuraciones locales del editor (VS Code)
+.vscode/
+
+# Archivos ocultos del sistema operativo
+.DS_Store
+Thumbs.db
